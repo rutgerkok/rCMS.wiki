@@ -1,5 +1,5 @@
 # rCMS
-rCMS is a website content management system written in PHP. It has the following features:
+rCMS is my small website content management system written in PHP. It has the following features:
 
 * Create, edit and delete articles, place them into categories
 * Create, edit and delete links, place them into menus
