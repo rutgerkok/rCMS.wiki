@@ -10,16 +10,34 @@ There are several types of widgets that can be added. Their purpose and edit scr
 ## Widget types
 
 ### Display articles
-Displays a list of articles from one or more categories.
+Displays a list of articles from one or more categories. The following options are available:
+
+* **Title** Title that appears just above the article list. May be left blank.
+* **Categories** The categories that the articles are fetched from.
+* **Article count** The maximum number of articles displayed.
+* **Display type** The way the articles are displayed. You can choose to use a compact list, or you can give articles more space by letting them display their intro.
+* **Order** Whether the order is old-to-new or new-to-old.
+* **Archive** Whether a link to the article archive is displayed.
 
 ### Calendar
-Displays a calendar of upcoming events.
+Displays a calendar of upcoming events. Only one option is available:
+
+* **Title** Title that appears just above the calendar. May be left blank.
 
 ### Comments
-Displays the latest comments on the site.
+Displays the latest comments on the site. The following options are available:
+
+* **Title** Title that appears just above the comment list. May be left blank.
+* **Comment count** The maximum number of comments that are displayed.
 
 ### Links
-Displays a list of links. The links are fetched from one of the menus on your site.
+Displays a list of links. The links are fetched from one of the menus on your site. The following options are available:
+
+* **Title** Title that appears just above the list of links. May be left blank.
+* **Menu** The menu to display the links of.
 
 ### Display text
-Displays a block of static text.
+Displays a block of static text. The following options are available:
+
+* **Title** Title that appears just above the block of text. May be left blank.
+* **Message** The text to display.
